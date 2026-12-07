@@ -1,58 +1,25 @@
 {
   "game": "xocdia",
-  "updatedAt": "2026-12-06T23:11:26.768Z",
+  "updatedAt": "2026-12-07T00:23:16.205Z",
   "maxHistory": 180,
   "totals": {
-    "rounds": 12595,
-    "win": 6329,
-    "lose": 6266,
+    "rounds": 12597,
+    "win": 6330,
+    "lose": 6267,
     "winRate": 50,
-    "profit": 63290000,
-    "currentStreak": 3,
+    "profit": 63300000,
+    "currentStreak": 1,
     "nextBet": 20000,
-    "lastSession": "2111207"
+    "lastSession": "2111335"
   },
   "state": {
     "loseStreak": 0,
     "predictSide": "LE",
     "localSession": 0,
-    "lastRoundKey": "s:2111207",
-    "streak": 3
+    "lastRoundKey": "s:2111335",
+    "streak": 1
   },
   "history": [
-    {
-      "session": "2108687",
-      "side": "LE",
-      "label": "LẺ",
-      "value": 3,
-      "display": "3 đỏ 1 trắng 🔴🔴🔴⚪",
-      "status": "WIN",
-      "bet": 10000,
-      "change": 10000,
-      "timestamp": 1796513124619
-    },
-    {
-      "session": "2108688",
-      "side": "LE",
-      "label": "LẺ",
-      "value": 1,
-      "display": "1 đỏ 3 trắng 🔴⚪⚪⚪",
-      "status": "WIN",
-      "bet": 10000,
-      "change": 10000,
-      "timestamp": 1796513157801
-    },
-    {
-      "session": "2108689",
-      "side": "CHAN",
-      "label": "CHẴN",
-      "value": 2,
-      "display": "2-2 ⚪⚪🔴🔴",
-      "status": "LOSE",
-      "bet": 10000,
-      "change": -10000,
-      "timestamp": 1796513191894
-    },
     {
       "session": "2108820",
       "side": "LE",
@@ -327,6 +294,28 @@
       "bet": 10000,
       "change": 10000,
       "timestamp": 1796598686768
+    },
+    {
+      "session": "2111334",
+      "side": "CHAN",
+      "label": "CHẴN",
+      "value": 2,
+      "display": "2-2 ⚪⚪🔴🔴",
+      "status": "LOSE",
+      "bet": 10000,
+      "change": -10000,
+      "timestamp": 1796602962393
+    },
+    {
+      "session": "2111335",
+      "side": "LE",
+      "label": "LẺ",
+      "value": 1,
+      "display": "1 đỏ 3 trắng 🔴⚪⚪⚪",
+      "status": "WIN",
+      "bet": 20000,
+      "change": 20000,
+      "timestamp": 1796602996205
     }
   ]
 }
