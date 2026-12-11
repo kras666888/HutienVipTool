@@ -1,47 +1,25 @@
 {
   "game": "taixiu",
-  "updatedAt": "2026-12-11T15:33:04.575Z",
+  "updatedAt": "2026-12-11T21:02:46.184Z",
   "maxHistory": 180,
   "totals": {
-    "rounds": 7466,
+    "rounds": 7467,
     "win": 3759,
-    "lose": 3707,
+    "lose": 3708,
     "winRate": 50,
-    "profit": 37590000,
-    "currentStreak": 1,
-    "nextBet": 20000,
-    "lastSession": 11328418
+    "profit": 37580000,
+    "currentStreak": -1,
+    "nextBet": 40000,
+    "lastSession": 11328718
   },
   "state": {
-    "loseStreak": 0,
+    "loseStreak": 1,
     "predictSide": "TÀI",
-    "streak": 1,
-    "lastSession": 11328418,
-    "lastResultSession": 11328418
+    "streak": -1,
+    "lastSession": 11328718,
+    "lastResultSession": 11328718
   },
   "history": [
-    {
-      "session": 11327344,
-      "side": "XỈU",
-      "label": "XỈU",
-      "value": 7,
-      "display": "1️⃣1️⃣5️⃣",
-      "status": "LOSE",
-      "bet": 10000,
-      "change": -10000,
-      "timestamp": 1796932357660
-    },
-    {
-      "session": 11327345,
-      "side": "XỈU",
-      "label": "XỈU",
-      "value": 10,
-      "display": "2️⃣3️⃣5️⃣",
-      "status": "WIN",
-      "bet": 20000,
-      "change": 20000,
-      "timestamp": 1796932423510
-    },
     {
       "session": 11327592,
       "side": "TÀI",
@@ -107,6 +85,17 @@
       "bet": 20000,
       "change": 20000,
       "timestamp": 1797003184575
+    },
+    {
+      "session": 11328718,
+      "side": "XỈU",
+      "label": "XỈU",
+      "value": 10,
+      "display": "4️⃣1️⃣5️⃣",
+      "status": "LOSE",
+      "bet": 10000,
+      "change": -10000,
+      "timestamp": 1797022966184
     }
   ]
 }
