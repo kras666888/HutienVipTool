@@ -1,47 +1,25 @@
 {
   "game": "xocdia",
-  "updatedAt": "2026-12-12T07:52:47.125Z",
+  "updatedAt": "2026-12-12T10:59:37.637Z",
   "maxHistory": 180,
   "totals": {
-    "rounds": 12679,
-    "win": 6363,
+    "rounds": 12681,
+    "win": 6365,
     "lose": 6316,
     "winRate": 50,
-    "profit": 63630000,
-    "currentStreak": 1,
+    "profit": 63650000,
+    "currentStreak": 3,
     "nextBet": 20000,
-    "lastSession": "2124850"
+    "lastSession": "2125182"
   },
   "state": {
     "loseStreak": 0,
-    "predictSide": "LE",
+    "predictSide": "CHAN",
     "localSession": 0,
-    "lastRoundKey": "s:2124850",
-    "streak": 1
+    "lastRoundKey": "s:2125182",
+    "streak": 3
   },
   "history": [
-    {
-      "session": "2122526",
-      "side": "CHAN",
-      "label": "CHẴN",
-      "value": 2,
-      "display": "2-2 ⚪⚪🔴🔴",
-      "status": "WIN",
-      "bet": 10000,
-      "change": 10000,
-      "timestamp": 1796982985091
-    },
-    {
-      "session": "2122527",
-      "side": "CHAN",
-      "label": "CHẴN",
-      "value": 2,
-      "display": "2-2 ⚪⚪🔴🔴",
-      "status": "LOSE",
-      "bet": 10000,
-      "change": -10000,
-      "timestamp": 1796983018083
-    },
     {
       "session": "2123122",
       "side": "LE",
@@ -173,6 +151,28 @@
       "bet": 40000,
       "change": 40000,
       "timestamp": 1797061967125
+    },
+    {
+      "session": "2125181",
+      "side": "LE",
+      "label": "LẺ",
+      "value": 3,
+      "display": "3 đỏ 1 trắng 🔴🔴🔴⚪",
+      "status": "WIN",
+      "bet": 10000,
+      "change": 10000,
+      "timestamp": 1797073143661
+    },
+    {
+      "session": "2125182",
+      "side": "CHAN",
+      "label": "CHẴN",
+      "value": 2,
+      "display": "2-2 ⚪⚪🔴🔴",
+      "status": "WIN",
+      "bet": 10000,
+      "change": 10000,
+      "timestamp": 1797073177637
     }
   ]
 }
