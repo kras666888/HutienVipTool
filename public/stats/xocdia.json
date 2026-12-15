@@ -1,47 +1,25 @@
 {
   "game": "xocdia",
-  "updatedAt": "2026-12-15T07:48:50.568Z",
+  "updatedAt": "2026-12-15T12:57:27.939Z",
   "maxHistory": 180,
   "totals": {
-    "rounds": 12718,
-    "win": 6383,
-    "lose": 6335,
+    "rounds": 12721,
+    "win": 6385,
+    "lose": 6336,
     "winRate": 50,
-    "profit": 63830000,
-    "currentStreak": 2,
-    "nextBet": 20000,
-    "lastSession": "2132479"
+    "profit": 63840000,
+    "currentStreak": -1,
+    "nextBet": 40000,
+    "lastSession": "2133027"
   },
   "state": {
-    "loseStreak": 0,
+    "loseStreak": 1,
     "predictSide": "CHAN",
     "localSession": 0,
-    "lastRoundKey": "s:2132479",
-    "streak": 2
+    "lastRoundKey": "s:2133027",
+    "streak": -1
   },
   "history": [
-    {
-      "session": "2130201",
-      "side": "CHAN",
-      "label": "CHẴN",
-      "value": 0,
-      "display": "4 trắng ⚪⚪⚪⚪",
-      "status": "LOSE",
-      "bet": 10000,
-      "change": -10000,
-      "timestamp": 1797243558902
-    },
-    {
-      "session": "2130202",
-      "side": "CHAN",
-      "label": "CHẴN",
-      "value": 2,
-      "display": "2-2 ⚪⚪🔴🔴",
-      "status": "LOSE",
-      "bet": 20000,
-      "change": -20000,
-      "timestamp": 1797243592900
-    },
     {
       "session": "2130855",
       "side": "LE",
@@ -140,6 +118,39 @@
       "bet": 10000,
       "change": 10000,
       "timestamp": 1797320930568
+    },
+    {
+      "session": "2133025",
+      "side": "CHAN",
+      "label": "CHẴN",
+      "value": 0,
+      "display": "4 trắng ⚪⚪⚪⚪",
+      "status": "WIN",
+      "bet": 10000,
+      "change": 10000,
+      "timestamp": 1797339381279
+    },
+    {
+      "session": "2133026",
+      "side": "CHAN",
+      "label": "CHẴN",
+      "value": 0,
+      "display": "4 trắng ⚪⚪⚪⚪",
+      "status": "WIN",
+      "bet": 10000,
+      "change": 10000,
+      "timestamp": 1797339414547
+    },
+    {
+      "session": "2133027",
+      "side": "LE",
+      "label": "LẺ",
+      "value": 1,
+      "display": "1 đỏ 3 trắng 🔴⚪⚪⚪",
+      "status": "LOSE",
+      "bet": 10000,
+      "change": -10000,
+      "timestamp": 1797339447939
     }
   ]
 }
