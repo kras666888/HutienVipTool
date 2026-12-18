@@ -1,36 +1,25 @@
 {
   "game": "tx2",
-  "updatedAt": "2026-12-18T15:30:52.195Z",
+  "updatedAt": "2026-12-18T18:34:15.172Z",
   "maxHistory": 180,
   "totals": {
-    "rounds": 7374,
-    "win": 3633,
-    "lose": 3741,
+    "rounds": 7376,
+    "win": 3634,
+    "lose": 3742,
     "winRate": 49,
     "profit": 36300000,
-    "currentStreak": 2,
-    "nextBet": 20000,
-    "lastSession": 12878414
+    "currentStreak": -1,
+    "nextBet": 40000,
+    "lastSession": 12878581
   },
   "state": {
-    "loseStreak": 0,
+    "loseStreak": 1,
     "predictSide": "XỈU",
-    "streak": 2,
-    "lastSession": 12878414,
-    "lastResultSession": 12878414
+    "streak": -1,
+    "lastSession": 12878581,
+    "lastResultSession": 12878581
   },
   "history": [
-    {
-      "session": 12877158,
-      "side": "XỈU",
-      "label": "XỈU",
-      "value": 8,
-      "display": "2️⃣5️⃣1️⃣",
-      "status": "LOSE",
-      "bet": 20000,
-      "change": -20000,
-      "timestamp": 1797525119944
-    },
     {
       "session": 12877292,
       "side": "XỈU",
@@ -250,17 +239,6 @@
       "bet": 10000,
       "change": 10000,
       "timestamp": 1797602185246
-    },
-    {
-      "session": 12877158,
-      "side": "XỈU",
-      "label": "XỈU",
-      "value": 8,
-      "display": "2️⃣5️⃣1️⃣",
-      "status": "LOSE",
-      "bet": 20000,
-      "change": -20000,
-      "timestamp": 1797525119944
     },
     {
       "session": 12877292,
@@ -525,6 +503,28 @@
       "bet": 10000,
       "change": 10000,
       "timestamp": 1797607852195
+    },
+    {
+      "session": 12878580,
+      "side": "XỈU",
+      "label": "XỈU",
+      "value": 9,
+      "display": "4️⃣3️⃣2️⃣",
+      "status": "WIN",
+      "bet": 10000,
+      "change": 10000,
+      "timestamp": 1797618789327
+    },
+    {
+      "session": 12878581,
+      "side": "TÀI",
+      "label": "TÀI",
+      "value": 11,
+      "display": "3️⃣6️⃣2️⃣",
+      "status": "LOSE",
+      "bet": 10000,
+      "change": -10000,
+      "timestamp": 1797618855172
     }
   ]
 }
