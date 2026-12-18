@@ -1,47 +1,25 @@
 {
   "game": "xocdia",
-  "updatedAt": "2026-12-18T08:14:03.225Z",
+  "updatedAt": "2026-12-18T09:00:27.844Z",
   "maxHistory": 180,
   "totals": {
-    "rounds": 12798,
-    "win": 6424,
-    "lose": 6374,
+    "rounds": 12801,
+    "win": 6426,
+    "lose": 6375,
     "winRate": 50,
-    "profit": 64240000,
-    "currentStreak": 3,
+    "profit": 64260000,
+    "currentStreak": 2,
     "nextBet": 20000,
-    "lastSession": "2140168"
+    "lastSession": "2140250"
   },
   "state": {
     "loseStreak": 0,
     "predictSide": "CHAN",
     "localSession": 0,
-    "lastRoundKey": "s:2140168",
-    "streak": 3
+    "lastRoundKey": "s:2140250",
+    "streak": 2
   },
   "history": [
-    {
-      "session": "2137684",
-      "side": "LE",
-      "label": "LẺ",
-      "value": 3,
-      "display": "3 đỏ 1 trắng 🔴🔴🔴⚪",
-      "status": "LOSE",
-      "bet": 10000,
-      "change": -10000,
-      "timestamp": 1797497360846
-    },
-    {
-      "session": "2137685",
-      "side": "LE",
-      "label": "LẺ",
-      "value": 1,
-      "display": "1 đỏ 3 trắng 🔴⚪⚪⚪",
-      "status": "WIN",
-      "bet": 20000,
-      "change": 20000,
-      "timestamp": 1797497394337
-    },
     {
       "session": "2137831",
       "side": "CHAN",
@@ -470,6 +448,39 @@
       "bet": 10000,
       "change": 10000,
       "timestamp": 1797581643225
+    },
+    {
+      "session": "2140248",
+      "side": "LE",
+      "label": "LẺ",
+      "value": 1,
+      "display": "1 đỏ 3 trắng 🔴⚪⚪⚪",
+      "status": "LOSE",
+      "bet": 10000,
+      "change": -10000,
+      "timestamp": 1797584361022
+    },
+    {
+      "session": "2140249",
+      "side": "CHAN",
+      "label": "CHẴN",
+      "value": 2,
+      "display": "2-2 ⚪⚪🔴🔴",
+      "status": "WIN",
+      "bet": 20000,
+      "change": 20000,
+      "timestamp": 1797584394092
+    },
+    {
+      "session": "2140250",
+      "side": "CHAN",
+      "label": "CHẴN",
+      "value": 4,
+      "display": "4 đỏ 🔴🔴🔴🔴",
+      "status": "WIN",
+      "bet": 10000,
+      "change": 10000,
+      "timestamp": 1797584427844
     }
   ]
 }
