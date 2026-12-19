@@ -1,58 +1,25 @@
 {
   "game": "xocdia",
-  "updatedAt": "2026-12-18T23:18:58.733Z",
+  "updatedAt": "2026-12-19T01:29:55.186Z",
   "maxHistory": 180,
   "totals": {
-    "rounds": 12823,
-    "win": 6437,
-    "lose": 6386,
+    "rounds": 12826,
+    "win": 6438,
+    "lose": 6388,
     "winRate": 50,
-    "profit": 64370000,
-    "currentStreak": 2,
-    "nextBet": 20000,
-    "lastSession": "2141759"
+    "profit": 64350000,
+    "currentStreak": -2,
+    "nextBet": 80000,
+    "lastSession": "2141994"
   },
   "state": {
-    "loseStreak": 0,
+    "loseStreak": 2,
     "predictSide": "LE",
     "localSession": 0,
-    "lastRoundKey": "s:2141759",
-    "streak": 2
+    "lastRoundKey": "s:2141994",
+    "streak": -2
   },
   "history": [
-    {
-      "session": "2139286",
-      "side": "CHAN",
-      "label": "CHẴN",
-      "value": 2,
-      "display": "2-2 ⚪⚪🔴🔴",
-      "status": "WIN",
-      "bet": 10000,
-      "change": 10000,
-      "timestamp": 1797551981220
-    },
-    {
-      "session": "2139287",
-      "side": "CHAN",
-      "label": "CHẴN",
-      "value": 0,
-      "display": "4 trắng ⚪⚪⚪⚪",
-      "status": "WIN",
-      "bet": 10000,
-      "change": 10000,
-      "timestamp": 1797552014251
-    },
-    {
-      "session": "2139288",
-      "side": "CHAN",
-      "label": "CHẴN",
-      "value": 2,
-      "display": "2-2 ⚪⚪🔴🔴",
-      "status": "WIN",
-      "bet": 10000,
-      "change": 10000,
-      "timestamp": 1797552047858
-    },
     {
       "session": "2139482",
       "side": "LE",
@@ -459,6 +426,39 @@
       "bet": 10000,
       "change": 10000,
       "timestamp": 1797635938733
+    },
+    {
+      "session": "2141992",
+      "side": "LE",
+      "label": "LẺ",
+      "value": 1,
+      "display": "1 đỏ 3 trắng 🔴⚪⚪⚪",
+      "status": "WIN",
+      "bet": 10000,
+      "change": 10000,
+      "timestamp": 1797643727468
+    },
+    {
+      "session": "2141993",
+      "side": "LE",
+      "label": "LẺ",
+      "value": 3,
+      "display": "3 đỏ 1 trắng 🔴🔴🔴⚪",
+      "status": "LOSE",
+      "bet": 10000,
+      "change": -10000,
+      "timestamp": 1797643761965
+    },
+    {
+      "session": "2141994",
+      "side": "CHAN",
+      "label": "CHẴN",
+      "value": 0,
+      "display": "4 trắng ⚪⚪⚪⚪",
+      "status": "LOSE",
+      "bet": 20000,
+      "change": -20000,
+      "timestamp": 1797643795186
     }
   ]
 }
