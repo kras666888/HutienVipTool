@@ -1,58 +1,25 @@
 {
   "game": "xocdia",
-  "updatedAt": "2026-12-20T08:03:16.352Z",
+  "updatedAt": "2026-12-20T13:18:49.782Z",
   "maxHistory": 180,
   "totals": {
-    "rounds": 12872,
-    "win": 6458,
-    "lose": 6414,
+    "rounds": 12875,
+    "win": 6460,
+    "lose": 6415,
     "winRate": 50,
-    "profit": 64510000,
-    "currentStreak": -3,
-    "nextBet": 160000,
-    "lastSession": "2145241"
+    "profit": 64600000,
+    "currentStreak": 2,
+    "nextBet": 20000,
+    "lastSession": "2145800"
   },
   "state": {
-    "loseStreak": 3,
+    "loseStreak": 0,
     "predictSide": "LE",
     "localSession": 0,
-    "lastRoundKey": "s:2145241",
-    "streak": -3
+    "lastRoundKey": "s:2145800",
+    "streak": 2
   },
   "history": [
-    {
-      "session": "2143200",
-      "side": "CHAN",
-      "label": "CHẴN",
-      "value": 4,
-      "display": "4 đỏ 🔴🔴🔴🔴",
-      "status": "LOSE",
-      "bet": 10000,
-      "change": -10000,
-      "timestamp": 1797684445352
-    },
-    {
-      "session": "2143201",
-      "side": "LE",
-      "label": "LẺ",
-      "value": 1,
-      "display": "1 đỏ 3 trắng 🔴⚪⚪⚪",
-      "status": "LOSE",
-      "bet": 20000,
-      "change": -20000,
-      "timestamp": 1797684479349
-    },
-    {
-      "session": "2143202",
-      "side": "LE",
-      "label": "LẺ",
-      "value": 1,
-      "display": "1 đỏ 3 trắng 🔴⚪⚪⚪",
-      "status": "WIN",
-      "bet": 40000,
-      "change": 40000,
-      "timestamp": 1797684512841
-    },
     {
       "session": "2143280",
       "side": "CHAN",
@@ -404,6 +371,39 @@
       "bet": 40000,
       "change": -40000,
       "timestamp": 1797753796352
+    },
+    {
+      "session": "2145798",
+      "side": "CHAN",
+      "label": "CHẴN",
+      "value": 2,
+      "display": "2-2 ⚪⚪🔴🔴",
+      "status": "LOSE",
+      "bet": 80000,
+      "change": -80000,
+      "timestamp": 1797772659970
+    },
+    {
+      "session": "2145799",
+      "side": "CHAN",
+      "label": "CHẴN",
+      "value": 2,
+      "display": "2-2 ⚪⚪🔴🔴",
+      "status": "WIN",
+      "bet": 160000,
+      "change": 160000,
+      "timestamp": 1797772695314
+    },
+    {
+      "session": "2145800",
+      "side": "LE",
+      "label": "LẺ",
+      "value": 3,
+      "display": "3 đỏ 1 trắng 🔴🔴🔴⚪",
+      "status": "WIN",
+      "bet": 10000,
+      "change": 10000,
+      "timestamp": 1797772729782
     }
   ]
 }
