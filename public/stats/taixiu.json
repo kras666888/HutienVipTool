@@ -1,69 +1,25 @@
 {
   "game": "taixiu",
-  "updatedAt": "2026-12-21T06:30:17.133Z",
+  "updatedAt": "2026-12-21T11:02:37.302Z",
   "maxHistory": 180,
   "totals": {
-    "rounds": 7613,
-    "win": 3828,
-    "lose": 3785,
+    "rounds": 7615,
+    "win": 3829,
+    "lose": 3786,
     "winRate": 50,
     "profit": 38280000,
-    "currentStreak": 1,
-    "nextBet": 20000,
-    "lastSession": 11341033
+    "currentStreak": -1,
+    "nextBet": 40000,
+    "lastSession": 11341281
   },
   "state": {
-    "loseStreak": 0,
-    "predictSide": "TÀI",
-    "streak": 1,
-    "lastSession": 11341033,
-    "lastResultSession": 11341033
+    "loseStreak": 1,
+    "predictSide": "XỈU",
+    "streak": -1,
+    "lastSession": 11341281,
+    "lastResultSession": 11341281
   },
   "history": [
-    {
-      "session": 11339760,
-      "side": "TÀI",
-      "label": "TÀI",
-      "value": 11,
-      "display": "6️⃣1️⃣4️⃣",
-      "status": "LOSE",
-      "bet": 10000,
-      "change": -10000,
-      "timestamp": 1797750725986
-    },
-    {
-      "session": 11339761,
-      "side": "TÀI",
-      "label": "TÀI",
-      "value": 14,
-      "display": "5️⃣3️⃣6️⃣",
-      "status": "LOSE",
-      "bet": 20000,
-      "change": -20000,
-      "timestamp": 1797750791866
-    },
-    {
-      "session": 11339804,
-      "side": "XỈU",
-      "label": "XỈU",
-      "value": 9,
-      "display": "3️⃣5️⃣1️⃣",
-      "status": "WIN",
-      "bet": 40000,
-      "change": 40000,
-      "timestamp": 1797753625593
-    },
-    {
-      "session": 11339805,
-      "side": "XỈU",
-      "label": "XỈU",
-      "value": 9,
-      "display": "5️⃣2️⃣2️⃣",
-      "status": "WIN",
-      "bet": 10000,
-      "change": 10000,
-      "timestamp": 1797753690453
-    },
     {
       "session": 11340092,
       "side": "TÀI",
@@ -294,6 +250,28 @@
       "bet": 20000,
       "change": 20000,
       "timestamp": 1797834617133
+    },
+    {
+      "session": 11341280,
+      "side": "TÀI",
+      "label": "TÀI",
+      "value": 12,
+      "display": "5️⃣1️⃣6️⃣",
+      "status": "WIN",
+      "bet": 10000,
+      "change": 10000,
+      "timestamp": 1797850892481
+    },
+    {
+      "session": 11341281,
+      "side": "TÀI",
+      "label": "TÀI",
+      "value": 14,
+      "display": "5️⃣3️⃣6️⃣",
+      "status": "LOSE",
+      "bet": 10000,
+      "change": -10000,
+      "timestamp": 1797850957301
     }
   ]
 }
