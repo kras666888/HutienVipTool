@@ -1,58 +1,25 @@
 {
   "game": "tx2",
-  "updatedAt": "2026-12-25T23:51:10.268Z",
+  "updatedAt": "2026-12-26T03:09:51.852Z",
   "maxHistory": 180,
   "totals": {
-    "rounds": 7503,
-    "win": 3703,
-    "lose": 3800,
+    "rounds": 7505,
+    "win": 3704,
+    "lose": 3801,
     "winRate": 49,
     "profit": 37000000,
-    "currentStreak": 2,
-    "nextBet": 20000,
-    "lastSession": 12888052
+    "currentStreak": -1,
+    "nextBet": 40000,
+    "lastSession": 12888233
   },
   "state": {
-    "loseStreak": 0,
+    "loseStreak": 1,
     "predictSide": "XỈU",
-    "streak": 2,
-    "lastSession": 12888052,
-    "lastResultSession": 12888052
+    "streak": -1,
+    "lastSession": 12888233,
+    "lastResultSession": 12888233
   },
   "history": [
-    {
-      "session": 12886757,
-      "side": "TÀI",
-      "label": "TÀI",
-      "value": 13,
-      "display": "6️⃣5️⃣2️⃣",
-      "status": "WIN",
-      "bet": 10000,
-      "change": 10000,
-      "timestamp": 1798157385218
-    },
-    {
-      "session": 12886787,
-      "side": "TÀI",
-      "label": "TÀI",
-      "value": 14,
-      "display": "3️⃣6️⃣5️⃣",
-      "status": "WIN",
-      "bet": 10000,
-      "change": 10000,
-      "timestamp": 1798159373104
-    },
-    {
-      "session": 12886788,
-      "side": "TÀI",
-      "label": "TÀI",
-      "value": 14,
-      "display": "4️⃣4️⃣6️⃣",
-      "status": "LOSE",
-      "bet": 10000,
-      "change": -10000,
-      "timestamp": 1798159426819
-    },
     {
       "session": 12887066,
       "side": "TÀI",
@@ -173,6 +140,28 @@
       "bet": 10000,
       "change": 10000,
       "timestamp": 1798242670268
+    },
+    {
+      "session": 12888232,
+      "side": "XỈU",
+      "label": "XỈU",
+      "value": 8,
+      "display": "5️⃣1️⃣2️⃣",
+      "status": "WIN",
+      "bet": 10000,
+      "change": 10000,
+      "timestamp": 1798254529180
+    },
+    {
+      "session": 12888233,
+      "side": "TÀI",
+      "label": "TÀI",
+      "value": 12,
+      "display": "3️⃣4️⃣5️⃣",
+      "status": "LOSE",
+      "bet": 10000,
+      "change": -10000,
+      "timestamp": 1798254591852
     }
   ]
 }
